@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Credentials & local config — NEVER commit
+credentials.json
+config.local.json
+config.local.ps1
+.env
+.env.*
+
+# Jama offline caches & vector indexes (per-machine, large, may contain project data)
+*.db
+*.vec.db
+models/
+
+# Per-project auto-sync schedule (contains real project ids + sync state)
+schedule.json
+
+# Build temp files (orphaned by a crash/Ctrl-C)
+*.tmp-*
+
+# Local self-test scratch data
+.selftest_data/
+.selftest_serve.log
+selftest_*/
+
+# admin_ui auto-launched service log (in data dir)
+admin_ui_server.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
